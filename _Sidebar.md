@@ -1,1 +1,0 @@
-![](file:///C:/Users/EPRRGLH/Pictures/large.jpg)
